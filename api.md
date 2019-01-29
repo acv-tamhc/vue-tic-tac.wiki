@@ -8,6 +8,6 @@ Method | HTTP request
 [**/tags**](#) | **GET** /tags |
 [**/tags**](#) | **POST** /tags/{tag_id} |
 [**/books**](#) | **GET** /books/{book_id} |
-[**/stories**](#) | **POST** /stories/{story_id}/purchase |
-[**/stories**](#) | **POST** /stories/{story_id}/stamp |
+[**/stories_purchase**](#) | **POST** /stories/{story_id}/purchase |
+[**/stories_stamp**](#) | **POST** /stories/{story_id}/stamp |
 [**/books_comment**](#) | **POST** /books/{book_id}/comment |
