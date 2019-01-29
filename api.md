@@ -22,4 +22,7 @@ HTTP request  | Method
 作品詳細画面用
 
 ### Example
-```ruby
+```json
+{
+ book: {}
+}
