@@ -1,13 +1,25 @@
 All URIs
 
-Method | HTTP request
+HTTP request  | Method
 ------------- | -------------
-[**/top**](#) | **GET** /top |
-[**/survey**](#) | **GET** /survey |
-[**/survey_answer**](#) | **GET** /survey/{survey_id}/answer |
-[**/tags**](#) | **GET** /tags |
-[**/tags**](#) | **POST** /tags/{tag_id} |
-[**/books**](#) | **GET** /books/{book_id} |
-[**/stories_purchase**](#) | **POST** /stories/{story_id}/purchase |
-[**/stories_stamp**](#) | **POST** /stories/{story_id}/stamp |
-[**/books_comment**](#) | **POST** /books/{book_id}/comment |
+[**/top**](#) | **GET** |
+[**/survey**](#) | **GET** |
+[**/survey/{survey_id}/answer**](#) | **POST** |
+[**/tags**](#) | **GET** |
+[**/tags/{tag_id}**](#) | **POST** |
+[**/books/{book_id}**](#) | **GET** |
+[**/stories/{story_id}/purchase**](#) | **POST** |
+[**/stories/{story_id}/stamp**](#) | **POST** |
+[**/books/{book_id}/comment**](#) | **POST** |
+
+
+### **get_book**
+
+> InlineResponse2002 get_book(book_id)
+
+作品詳細
+
+作品詳細画面用
+
+### Example
+```ruby
